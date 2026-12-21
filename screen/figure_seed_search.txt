@@ -1,0 +1,3 @@
+Seeds 0-199999, NumPy RandomState, first n standard-normal draws against the sorted LG+PBS dots:
+  panel S4A (28 dots): smallest RMS difference 0.061 (seed 65763); a match would give about 0.01
+  panel S4B (30 dots): smallest RMS difference 0.070 (seed 26465); a match would give about 0.01
